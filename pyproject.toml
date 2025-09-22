@@ -1,0 +1,22 @@
+[project]
+name = "umq"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jaroslav Henner", email = "1187265+jarovo@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "uritools>=5.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+    "pyzmq>=27.1.0",
+]
